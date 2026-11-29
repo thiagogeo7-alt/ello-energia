@@ -473,6 +473,36 @@
         "views": 1
       },
       "pontuacao": 0.3
+    },
+    {
+      "data": "2026-11-29T20:05:32+00:00",
+      "tipo": "reel",
+      "ref": "R11",
+      "estrategia": "teste",
+      "formato": "explicativo",
+      "argumento": "Planeta e bolso: energia limpa do sol, menos CO₂ e economia de até 50%",
+      "argumento_base": "Planeta e bolso: energia limpa do sol, menos CO₂, e economia de até 50% na conta",
+      "publico": "dona de pet shop",
+      "testes": {
+        "gancho": "provocacao",
+        "horario": "17"
+      },
+      "tema": "Pet shop que economiza na luz e ajuda o planeta com energia solar compartilhada",
+      "gancho": "Desenhos simples mostram o pet shop gastando muita luz, a usina solar da ELLO mandando créditos pela rede e a conta menor com ar mais limpo.",
+      "palavra_chave": "ECONOMIZAR",
+      "textos": [
+        "ENERGIA LIMPA",
+        "NÃO SAI CARO",
+        "Pet shop gasta luz o dia todo. E dá pra pagar menos.",
+        "A usina da ELLO gera energia limpa e vira crédito.",
+        "Até cinquenta por cento menos na conta e ar mais limpo",
+        "TEM JEITO!"
+      ],
+      "legenda": "Energia limpa não precisa pesar no bolso. 🌱\nA usina solar da ELLO gera créditos que abatem direto na sua conta de luz, com economia de até 50%.\nSem obra, sem placa no telhado e sem custo de adesão. Você continua com a mesma distribuidora e ainda ajuda o planeta.\n💬 Comente ECONOMIZAR e ganhe a análise da sua conta de luz GRÁTIS.\nOu chama no WhatsApp: (19) 99562-1927\n🎬 Vídeo criado com inteligência artificial.\n#energiasolar #energialimpa #economia #campinas #taquaral",
+      "media_id": "18172182163467638",
+      "permalink": "https://www.instagram.com/reel/DgVpTYxy2js/",
+      "modo": "cenas",
+      "teste": true
     }
   ],
   "comentarios_respondidos": [
@@ -738,6 +768,31 @@
       "data": "2026-11-27T22:05:21+00:00",
       "servico": "Claude (texto)",
       "usd": 0.03
+    },
+    {
+      "data": "2026-11-29T20:02:19+00:00",
+      "servico": "fal.ai imagens (3 cenas)",
+      "usd": 0.06
+    },
+    {
+      "data": "2026-11-29T20:02:36+00:00",
+      "servico": "fal.ai vozes",
+      "usd": 0.016
+    },
+    {
+      "data": "2026-11-29T20:03:01+00:00",
+      "servico": "fal.ai vídeo das cenas (H3 Turbo)",
+      "usd": 0.57
+    },
+    {
+      "data": "2026-11-29T20:03:12+00:00",
+      "servico": "fal.ai trilha",
+      "usd": 0.01
+    },
+    {
+      "data": "2026-11-29T20:05:32+00:00",
+      "servico": "Claude (texto)",
+      "usd": 0.03
     }
   ],
   "acoes": [
@@ -880,11 +935,21 @@
       "data": "2026-11-27T22:05:21+00:00",
       "tipo": "reel",
       "detalhe": "Dono de mercadinho tira dúvidas sobre mitos da energia solar compartilhada (dialogo)"
+    },
+    {
+      "data": "2026-11-29T20:05:32+00:00",
+      "tipo": "story",
+      "detalhe": "Reels copiado para os Stories: Pet shop que economiza na luz e ajuda o planeta com energia solar compartilhada"
+    },
+    {
+      "data": "2026-11-29T20:05:32+00:00",
+      "tipo": "reel",
+      "detalhe": "Pet shop que economiza na luz e ajuda o planeta com energia solar compartilhada (explicativo)"
     }
   ],
   "total_leads": 5,
-  "atualizado_em": "2026-11-29T20:00:41+00:00",
-  "metricas_atualizadas_em": "2026-11-29T14:30:56+00:00",
+  "atualizado_em": "2026-11-29T20:05:32+00:00",
+  "metricas_atualizadas_em": "2026-11-29T20:01:36+00:00",
   "seguidores": [
     {
       "data": "2026-11-18T22:24:08+00:00",
