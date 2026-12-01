@@ -512,6 +512,23 @@
         "views": 1
       },
       "pontuacao": 0.3
+    },
+    {
+      "data": "2026-12-01T15:02:23+00:00",
+      "tipo": "carrossel",
+      "ref": "C6",
+      "tema": "Síndico: economia na conta de luz do condomínio sem obra e sem placa",
+      "gancho": "A conta de luz do condomínio pesa? Dá para economizar até 50% sem obra e sem placa.",
+      "legenda": "Síndico, a conta de luz do condomínio está pesando no orçamento? 💡\n\nCom a energia solar compartilhada da ELLO, o condomínio pode economizar até 50% na conta de luz das áreas comuns.\nSem obra, sem placa no telhado e sem custo de adesão. A distribuidora continua a mesma.\nÉ só enviar uma conta de luz recente e receber a proposta gratuita em até 24 horas.\n\nSalve este post e mande para o síndico do seu prédio. 📲\nChama no WhatsApp: (19) 99562-1927\n\n#energiasolar #energiacompartilhada #contadeluz #campinas #regiaodecampinas",
+      "imagens": [
+        "https://raw.githubusercontent.com/thiagogeo7-alt/ello-energia/midia/carrossel-20261201-1501-1.jpg",
+        "https://raw.githubusercontent.com/thiagogeo7-alt/ello-energia/midia/carrossel-20261201-1501-2.jpg",
+        "https://raw.githubusercontent.com/thiagogeo7-alt/ello-energia/midia/carrossel-20261201-1501-3.jpg",
+        "https://raw.githubusercontent.com/thiagogeo7-alt/ello-energia/midia/carrossel-20261201-1501-4.jpg",
+        "https://raw.githubusercontent.com/thiagogeo7-alt/ello-energia/midia/carrossel-20261201-1501-5.jpg"
+      ],
+      "media_id": "18039632447661456",
+      "permalink": "https://www.instagram.com/p/DgaQU-PjJfY/"
     }
   ],
   "comentarios_respondidos": [
@@ -802,6 +819,11 @@
       "data": "2026-11-29T20:05:32+00:00",
       "servico": "Claude (texto)",
       "usd": 0.03
+    },
+    {
+      "data": "2026-12-01T15:02:23+00:00",
+      "servico": "Claude (texto)",
+      "usd": 0.03
     }
   ],
   "acoes": [
@@ -954,11 +976,16 @@
       "data": "2026-11-29T20:05:32+00:00",
       "tipo": "reel",
       "detalhe": "Pet shop que economiza na luz e ajuda o planeta com energia solar compartilhada (explicativo)"
+    },
+    {
+      "data": "2026-12-01T15:02:23+00:00",
+      "tipo": "carrossel",
+      "detalhe": "Síndico: economia na conta de luz do condomínio sem obra e sem placa"
     }
   ],
   "total_leads": 5,
-  "atualizado_em": "2026-12-01T15:00:46+00:00",
-  "metricas_atualizadas_em": "2026-12-01T12:30:45+00:00",
+  "atualizado_em": "2026-12-01T15:02:23+00:00",
+  "metricas_atualizadas_em": "2026-12-01T15:01:33+00:00",
   "seguidores": [
     {
       "data": "2026-11-18T22:24:08+00:00",
