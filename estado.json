@@ -528,7 +528,45 @@
         "https://raw.githubusercontent.com/thiagogeo7-alt/ello-energia/midia/carrossel-20261201-1501-5.jpg"
       ],
       "media_id": "18039632447661456",
-      "permalink": "https://www.instagram.com/p/DgaQU-PjJfY/"
+      "permalink": "https://www.instagram.com/p/DgaQU-PjJfY/",
+      "metricas": {
+        "reach": 1,
+        "likes": 0,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0
+      },
+      "pontuacao": 0.2
+    },
+    {
+      "data": "2026-12-02T00:05:59+00:00",
+      "tipo": "reel",
+      "ref": "R12",
+      "estrategia": "teste",
+      "formato": "reacao",
+      "argumento": "Como funciona: usina solar gera energia, entra na rede e vira crédito na conta",
+      "argumento_base": "Como funciona: usina solar gera energia, ela entra na rede e vira crédito na sua conta",
+      "publico": "morador de apartamento alugado",
+      "testes": {
+        "gancho": "historia",
+        "horario": "21"
+      },
+      "tema": "Inquilina de apartamento se assusta com a conta e descobre como a usina solar vira crédito",
+      "gancho": "Camila, que mora num apê alugado, abre a conta de luz e leva um susto, mas depois entende que a usina solar manda energia pra rede e ela vira crédito na conta, sem placa no telhado.",
+      "palavra_chave": "ECONOMIZAR",
+      "textos": [
+        "O APÊ DA CAMILA",
+        "TEVE UM SUSTO...",
+        "Quinhentos reais de luz?! Moro de aluguel, e agora?",
+        "A usina solar gera a energia e ela entra na rede.",
+        "Vira crédito na minha conta: economia de até 50%!",
+        "TEM JEITO!"
+      ],
+      "legenda": "O apê da Camila é alugado e a conta de luz veio assustadora 😅\nSem telhado, sem placa e sem obra, como economizar?\nÉ simples: a usina solar gera a energia, ela entra na rede da distribuidora e vira crédito na sua conta. Economia de até 50%, sem custo de adesão e você continua com a mesma distribuidora.\nComente ECONOMIZAR e receba a análise da sua conta de luz GRÁTIS. Ou chama no WhatsApp: (19) 99562-1927 💛\n🎬 Vídeo criado com inteligência artificial.\n#energiasolar #contadeluz #campinas #economia #energiacompartilhada",
+      "media_id": "18138014378505541",
+      "permalink": "https://www.instagram.com/reel/DgbOU6pzCgf/",
+      "modo": "cenas",
+      "teste": true
     }
   ],
   "comentarios_respondidos": [
@@ -824,6 +862,31 @@
       "data": "2026-12-01T15:02:23+00:00",
       "servico": "Claude (texto)",
       "usd": 0.03
+    },
+    {
+      "data": "2026-12-02T00:02:04+00:00",
+      "servico": "fal.ai imagens (3 cenas)",
+      "usd": 0.06
+    },
+    {
+      "data": "2026-12-02T00:02:21+00:00",
+      "servico": "fal.ai vozes",
+      "usd": 0.015
+    },
+    {
+      "data": "2026-12-02T00:02:50+00:00",
+      "servico": "fal.ai vídeo das cenas (H3 Turbo)",
+      "usd": 0.56
+    },
+    {
+      "data": "2026-12-02T00:02:56+00:00",
+      "servico": "fal.ai trilha",
+      "usd": 0.01
+    },
+    {
+      "data": "2026-12-02T00:06:00+00:00",
+      "servico": "Claude (texto)",
+      "usd": 0.03
     }
   ],
   "acoes": [
@@ -981,11 +1044,21 @@
       "data": "2026-12-01T15:02:23+00:00",
       "tipo": "carrossel",
       "detalhe": "Síndico: economia na conta de luz do condomínio sem obra e sem placa"
+    },
+    {
+      "data": "2026-12-02T00:05:59+00:00",
+      "tipo": "story",
+      "detalhe": "Reels copiado para os Stories: Inquilina de apartamento se assusta com a conta e descobre como a usina solar vira crédito"
+    },
+    {
+      "data": "2026-12-02T00:06:00+00:00",
+      "tipo": "reel",
+      "detalhe": "Inquilina de apartamento se assusta com a conta e descobre como a usina solar vira crédito (reacao)"
     }
   ],
   "total_leads": 5,
-  "atualizado_em": "2026-12-01T23:45:33+00:00",
-  "metricas_atualizadas_em": "2026-12-01T15:01:33+00:00",
+  "atualizado_em": "2026-12-02T00:06:00+00:00",
+  "metricas_atualizadas_em": "2026-12-02T00:01:25+00:00",
   "seguidores": [
     {
       "data": "2026-11-18T22:24:08+00:00",
